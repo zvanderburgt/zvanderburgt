@@ -17,7 +17,7 @@ deploy, and then the bug report from the person using it.
 
 ### [LAXDB](https://laxdb.netlify.app) — the lacrosse player database · [code](https://github.com/zvanderburgt/laxdb)
 
-**26,756 players, one merged career each.** Lacrosse has no Elite Prospects: a college player's
+**25,000+ players, one merged career each.** Lacrosse has no Elite Prospects: a college player's
 stats live on a school athletics page, his summer box season on a league site running different
 software, his pro career behind a league API, and the record book in PDFs. LAXDB joins them into a
 single profile — position-aware stat columns, a game log reassembled from official box scores,
