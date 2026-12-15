@@ -34,14 +34,6 @@ dictate, photograph a handwritten list, scan a barcode, paste a recipe. Offline-
 phones can share one list through a Google Sheet you own, with per-field merge, version vectors and
 deletion tombstones so a removed item can't ghost back in on the next sync.
 
-### [Ghost Hand](https://github.com/zvanderburgt/ghost-hand) — Windows gesture control · [code](https://github.com/zvanderburgt/ghost-hand)
-
-Cursor, media keys, macros, soundboard, per-app volume and per-app profiles from 21 hand landmarks
-on an Intel RealSense camera, living in the system tray with a live view of what the classifier
-thinks. Python, MediaPipe, PyInstaller: a portable `GhostHand-0.6.0-win64.zip`, nothing installed,
-no admin rights. It also runs against a synthetic hand when there's no camera, which is how most of
-it was built.
-
 ## What I do at work
 
 Five years at an electrical wholesaler, the last two as a software developer, where the users are
