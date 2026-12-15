@@ -10,11 +10,6 @@ deploy, and then the bug report from the person using it.
 
 ## Built in public
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/zvanderburgt/laxdb/main/docs/screenshots/scorebook-home.png" width="470" alt="LAXDB home page in the Scorebook design">
-  <img src="https://raw.githubusercontent.com/zvanderburgt/breadcrumb/main/docs/screenshots/list-phone.png" width="185" alt="Breadcrumb shopping list on a phone">
-</p>
-
 ### [LAXDB](https://laxdb.netlify.app) — the lacrosse player database · [code](https://github.com/zvanderburgt/laxdb)
 
 **49,000+ players, one merged career each.** Lacrosse has no Elite Prospects: a college player's
@@ -25,6 +20,8 @@ comparable players by z-score inside the position group, a peer rank, and 126 se
 record-book context. React + TypeScript on a Postgres/Supabase backend. No synthetic stat lines:
 where a source doesn't publish a field, the page hides it or labels the gap.
 
+<img src="https://raw.githubusercontent.com/zvanderburgt/laxdb/main/docs/screenshots/scorebook-home.png" width="640" alt="LAXDB home page in the Scorebook design">
+
 ### [Breadcrumb](https://breadcrumbapp.netlify.app) — a grocery list that learns your store · [code](https://github.com/zvanderburgt/breadcrumb)
 
 Check-off order is the input. Each trip strengthens relationships between consecutive items,
@@ -33,6 +30,8 @@ back sorted along the path you actually walk — no aisle editor, no store setup
 dictate, photograph a handwritten list, scan a barcode, paste a recipe. Offline-first PWA, and two
 phones can share one list through a Google Sheet you own, with per-field merge, version vectors and
 deletion tombstones so a removed item can't ghost back in on the next sync.
+
+<img src="assets/breadcrumb-shopping-list.png" width="260" alt="Breadcrumb on a phone showing a grocery list grouped by store section">
 
 ## What I do at work
 
