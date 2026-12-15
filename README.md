@@ -4,20 +4,20 @@
 software a business actually runs on — requirements, architecture, frontend, backend, SQL Server,
 deploy, and then the bug report from the person using it.
 
-[Email](mailto:zvanderburgt@gmail.com) · [LinkedIn](https://www.linkedin.com/in/zachary-vanderburgt) · [LAXDB](https://laxdb.netlify.app) · [Breadcrumb](https://breadcrumbapp.netlify.app)
+[**Portfolio**](https://zvanderburgt.netlify.app/) · [Email](mailto:zvanderburgt@gmail.com) · [LinkedIn](https://www.linkedin.com/in/zachary-vanderburgt) · [LAXDB](https://laxdb.netlify.app) · [Breadcrumb](https://breadcrumbapp.netlify.app)
 
 ---
 
 ## Built in public
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/zvanderburgt/laxdb/main/docs/screenshots/home.png" width="470" alt="LAXDB home page">
+  <img src="https://raw.githubusercontent.com/zvanderburgt/laxdb/main/docs/screenshots/scorebook-home.png" width="470" alt="LAXDB home page in the Scorebook design">
   <img src="https://raw.githubusercontent.com/zvanderburgt/breadcrumb/main/docs/screenshots/list-phone.png" width="185" alt="Breadcrumb shopping list on a phone">
 </p>
 
 ### [LAXDB](https://laxdb.netlify.app) — the lacrosse player database · [code](https://github.com/zvanderburgt/laxdb)
 
-**25,000+ players, one merged career each.** Lacrosse has no Elite Prospects: a college player's
+**49,000+ players, one merged career each.** Lacrosse has no Elite Prospects: a college player's
 stats live on a school athletics page, his summer box season on a league site running different
 software, his pro career behind a league API, and the record book in PDFs. LAXDB joins them into a
 single profile — position-aware stat columns, a game log reassembled from official box scores,
